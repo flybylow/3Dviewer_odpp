@@ -2,6 +2,24 @@
 
 A modern web application for viewing 3D models in augmented reality using React and the React-Markerless-AR library. This project showcases a Burgundy Velvet Dress model with multiple viewing modes.
 
+## About Human Machine
+
+This 3D viewer is a demonstration component for **Human Machine**, a startup building Digital Product Passports (DPP) that consumers actually trust. We turn mandatory EU compliance into competitive advantage through beautiful consumer experiences, web3 architecture, and open-source protocols.
+
+### Project Documentation
+
+- **[Pitch Deck](./docs/PITCH_DECK.md)** - Full 7-slide presentation (5-7 slides, <2 min)
+- **[Presentation Notes](./docs/PRESENTATION_NOTES.md)** - Visual guide, timing, and speaker notes
+- **[One-Pager](./docs/ONE_PAGER.md)** - Executive summary and leave-behind
+
+**Key Context:**
+- 250,000 EU manufacturers must implement DPPs by 2030
+- February 2027 battery deadline creates urgent demand
+- €2.3B+ market opportunity
+- We're the only team combining manufacturing expertise + web3 + enterprise UX
+
+---
+
 ## Features
 
 - **Model Viewer**: Interactive 3D model viewing with zoom, pan, and rotate controls
@@ -61,7 +79,11 @@ npm run preview
 ## Project Structure
 
 ```
-3Dviz/
+3Dviewer_odpp/
+├── docs/
+│   ├── PITCH_DECK.md           # Human Machine pitch deck (7 slides)
+│   ├── PRESENTATION_NOTES.md   # Visual guide and speaker notes
+│   └── ONE_PAGER.md            # Executive summary
 ├── public/
 │   └── models/                 # 3D model files
 │       ├── Burgundy Velvet Dress_gltf_thin.gltf
